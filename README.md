@@ -1,4 +1,4 @@
-# UIUX-Experiment-3
+# UI-UX-Experiment-3
 
 ## Aim:
 To perform a heuristic evaluation of Spotify and YouTube Music by comparing their user experience using Nielsen’s usability heuristics, identifying usability issues, and proposing design improvements to enhance navigation, accessibility, consistency, and overall user satisfaction.
